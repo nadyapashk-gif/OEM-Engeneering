@@ -12,16 +12,18 @@ body
 a
   text-decoration none
   color $text-main
-  &:hover 
+
+  &:hover
     color $bg-teal
 
 .container
-  max-width 1200px
+  max-width $container-width
   margin 0 auto
   padding 0 20px
 
-header,footer
-    margin 0 
+header,
+footer
+  margin 0
 
 .placeholder-img
   width 100%
@@ -31,6 +33,6 @@ header,footer
   align-items center
   color $bg-dark
   font-size 12px
-  
+
   &.factory
-       height 350px
+    height 350px

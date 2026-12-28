@@ -1,21 +1,20 @@
-// --- СПИСКИ ---
+@import '_vars'
+
 .list-custom
   list-style-type none
-  
-  &--dash
-    li
-      &::before
-        content '-'
-        background transparent
-        color $bg-teal
-        font-size 30px
-        
+
+  &--dash li::before
+    content '-'
+    background transparent
+    color $bg-teal
+    font-size 30px
+
   li
     position relative
     margin-bottom 10px
     font-size 30px
     color $text-main
-    
+
     &::before
       content '-'
       padding-right 5px

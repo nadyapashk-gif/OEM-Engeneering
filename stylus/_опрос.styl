@@ -1,40 +1,49 @@
 @import '_vars'
+
 @media (max-width: 768px)
-  // --- ОПРОС (SURVEY) ---
-  .survey
-    &-section
-      padding 30px 32px 170px
-      
-    &-main-title
+  .survey-section
+    padding 30px 32px 170px
+
+  .survey-main-title
+    font-size 20px
+    margin-bottom 30px
+    padding 0 10px
+    color $text-main
+
+  .survey-box
+    width 100%
+    padding 20px 10px
+    border 1px solid $bg-teal
+
+    &__title
       font-size 20px
       margin-bottom 30px
-      padding 0 10px
-
-    &-box
-      width 100%
-      padding 20px 10px
-      
-      &__title
-        font-size 20px
-        margin-bottom 30px
+      color $bg-teal
 
   .form-label
     font-size 14px
-    
+    color $text-main
+
   .custom-dropdown
     &__trigger
       font-size 14px
       padding 10px
       height 25px
+      background-color $bg-teal
+      color $text-main
 
     &__arrow
       width 14px
-      height 11px  
-      
+      height 11px
+
     &__option
       font-size 14px
       padding 10px 15px
+      color $text-main
 
   .btn-next
     font-size 14px
     padding 8px 20px
+    background-color transparent
+    color $text-main
+    border 1px solid $bg-teal
